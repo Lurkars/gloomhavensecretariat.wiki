@@ -227,6 +227,10 @@
     <li><strong>Automatic scenario level</strong> Automatic set scenario level [default: true]</li>
     <li><strong>Scenario level adjustment</strong> Adjustment of the scenario level to change difficulty [default: 0]
     </li>
+    <li><strong>Level bonuses adjustment</strong> Adjustment of the scenario bonuses (gold+XP) level [default: 0]
+    </li>
+    <li><strong>&ge; 5 player rules</strong> When &ge; 5 player, use level+2 and bonuses on level [default: true]
+    </li>
     <li><strong>Automatic expire conditions</strong> corresponding conditions will automatically removed after the
       figures turn, for example <strong>Strenghen</strong> will be removed after turn [default: true]</li>
     <li><strong>Automatic apply conditions</strong> corresponding conditions are automatically applied before and after
@@ -264,3 +268,10 @@
     <li><strong>Password</strong> The password is your unique identifier for the game, you can also generate a random
       UUID for it.</li>
   </ul>
+
+  <h3 id="custom">Custom Data</h3>
+
+  <p>To add custom data or change existing data, make your data available over network. For example via GitHub pages on the internet. Afterwards just open the <strong>Main Menu <img class="icon"
+        width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/menu.svg"></strong> and click the <strong>Data Management</strong> button. Under <strong>Edition Data Url</strong> add the URL to the data and click the <img class="icon filter-gray" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/plus.svg"> button.</p>
+
+  <p>An example repository can be found at <a href="https://github.com/Lurkars/ghs-custom-demo" target="_blank">github.com/Lurkars/ghs-custom-demo</a> which is published at <a href="https://lurkars.github.io/ghs-custom-demo/" target="_blank">lurkars.github.io/ghs-custom-demo</a>. So as an example, add <code>https://lurkars.github.io/ghs-custom-demo/custom-demo.json</code> for a <i>complete</i> custom edition.</p>
