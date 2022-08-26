@@ -1,3 +1,21 @@
+<style>
+.filter-gray {
+  filter: var(--ghs-filter-gray);
+}
+
+.filter-yellow {
+  filter: var(--ghs-filter-yellow);
+}
+
+.filter-red {
+  filter: var(--ghs-filter-red);
+}
+
+.active-border {
+  box-shadow: 0px 0px 10px 5px var(--ghs-color-blue);
+}
+</style>
+
 <h1>Gloomhaven Secretary Wiki</h1>
 
   <ul>
@@ -45,7 +63,7 @@
 
   <h3 id="scenario-level">Scenario level</h3>
 
-  <p>On bottom in the middle the current scenario level with it's corresponding values for <strong>loot <img
+  <p>On bottom in the middle the current scenario level with it's corresponding values for <strong>gold conversion <img
         class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/loot.svg"></strong>, <strong>trap damage <img class="icon"
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/trap.svg"></strong> , <strong>experience <img class="icon"
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/experience.svg"></strong> and <strong>hazardous terrain <img class="icon"
@@ -53,11 +71,11 @@
 
   <p>To adjust difficulty see <strong>Scenario level adjustment</strong> in <a href="#settings">Settings</a>.</p>
 
-<p>To change the level manually just click on the values and first disable <strong>Automatic level calculation</strong>, afterwards select the corresponding level.<br>
-The recommended level based on the character's level is highlighted with a lighter
+<p>To change the level manually just click on the values and first disable <strong>Automatic level calculation</strong>, afterwards select the corresponding level. The recommended level based on the character's level is highlighted with a lighter
     circle if not matching the current level. (To change character levels, see <a href="#updating-character">Updating
-      character</a> or additional <a href="#managing-character">Managing character</a>.) For solo level calculation
-    select the <strong>Solo</strong> option.</p>
+      character</a> or additional <a href="#managing-character">Managing character</a>.)</p>
+
+<p>For solo level calculation select the <strong>Solo</strong> option.</p>
 
   <h3 id="spawn-monster">Spawn Monster</h3>
 
@@ -71,7 +89,7 @@ The recommended level based on the character's level is highlighted with a light
   <p>Before starting the round, each character must have it's initiative set. The initiative can be set by clicking on
     the <strong>character portrait</strong>, the
     <img class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/initiative.svg"> icon next to it or by entering it directly in the <strong>input
-      field</strong> under the <img class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/initiative.svg"> icon.
+      field</strong> under the <img class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/initiative.svg"> icon. Additionally drag the character portrait to change initiative.
   </p>
 
   <h3 id="start-round">Start Round</h3>
@@ -111,6 +129,10 @@ The recommended level based on the character's level is highlighted with a light
       width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/status/health.svg"> icon on the bottom of the menu. There is also a summon <img class="icon"
       width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/summons/blue.png"> icon to mark an entity as summoned.
   </p>
+
+  <h5 id="monster-entity-active">Entity active state</h5>
+
+  <p>On every monster turn, all entities are marked as active, visible by a <span class="active-entity-border">red highlight</span>. Double click on the standee to mark the end turn of the entity.</p>
 
   <h4 id="updating-character">Updating character</h4>
 
@@ -183,7 +205,7 @@ The recommended level based on the character's level is highlighted with a light
     a Range value is automatically added to the Attack ability [default: true]</li>
   <li><strong>Elite standees first</strong> Show elite standees first when ordering standees [default: true]</li>
   <li><strong>Hide stats</strong> Hide stats of not spawned monster [default: true]</li>
-  <li><strong>Drag Initiative/HP/XP/Loot</strong> Drag support for changing values. To change initiative drag over the character image. For hit points, experience and loot drag over the values  [default: true]</li>
+  <li><strong>Drag Initiative/HP/XP/Loot</strong> Drag support for changing values. To change initiative drag over the character portrait. For hit points, experience and loot drag over the values  [default: true]</li>
   <li><strong>Show ability numbers</strong> Show the card number on ability cards [default: true]</li>
   <li><strong>Automatic scenario level</strong> Automatic set scenario level [default: true]</li>
   <li><strong>Scenario level adjustment</strong> Adjustment of the scenario level to change difficulty [default: 0]
