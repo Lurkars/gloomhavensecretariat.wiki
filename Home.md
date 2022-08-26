@@ -232,9 +232,7 @@
     a Range value is automatically added to the Attack ability [default: true]</li>
   <li><strong>Elite standees first</strong> Show elite standees first when ordering standees [default: true]</li>
   <li><strong>Hide stats</strong> Hide stats of not spawned monster [default: true]</li>
-  <li><strong>Drag Initiative</strong> Drag over the character image to choose Initiative [default: true]</li>
-  <li><strong>Drag HP</strong> Drag over the hit point label to decrease or increase hit points of character or
-    monster standee [default: true]</li>
+  <li><strong>Drag Initiative/HP/XP/Loot</strong> Drag support for changing values. To change initiative drag over the character image. For hit points, experience and loot drag over the values  [default: true]</li>
   <li><strong>Show ability numbers</strong> Show the card number on ability cards [default: true]</li>
   <li><strong>Automatic scenario level</strong> Automatic set scenario level [default: true]</li>
   <li><strong>Scenario level adjustment</strong> Adjustment of the scenario level to change difficulty [default: 0]
