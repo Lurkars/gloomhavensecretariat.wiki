@@ -1,21 +1,3 @@
-<style>
-.filter-gray {
-  filter: var(--ghs-filter-gray);
-}
-
-.filter-yellow {
-  filter: var(--ghs-filter-yellow);
-}
-
-.filter-red {
-  filter: var(--ghs-filter-red);
-}
-
-.active-border {
-  box-shadow: 0px 0px 10px 5px var(--ghs-color-blue);
-}
-</style>
-
 <h1>Gloomhaven Secretary Wiki</h1>
 
   <ul>
