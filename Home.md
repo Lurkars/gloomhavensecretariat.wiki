@@ -17,7 +17,8 @@
     sharing the same game, the server component <a target="_blank"
       href="https://github.com/Lurkars/ghs-server">Gloomhaven Secretary Server</a> is required.</p>
 
-    <a href="https://github.com/Lurkars/gloomhavensecretary#current-features">Current Features</a>
+<p><a href="https://github.com/Lurkars/gloomhavensecretary#current-features">Current Features</a></p>
+
   <h2 id="basic">Basic Usage</h2>
 
   <p>On first start a new game is created. The current game is saved in the browser, so no game state is lost
