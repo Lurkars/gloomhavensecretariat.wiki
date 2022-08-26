@@ -100,10 +100,12 @@
         class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/loot.svg"></strong>, <strong>trap damage <img class="icon"
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/trap.svg"></strong> , <strong>experience <img class="icon"
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/experience.svg"></strong> and <strong>hazardous terrain <img class="icon"
-        width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/terrain.svg"></strong> are shown. The scenario level is automatically set.</p>
+        width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/terrain.svg"></strong> are shown. The scenario level is automatically set based on the added character level.</p>
 
-  <p>To change the level just click on the values and select the corresponding level. This will disable automatic
-    scenario level calculation! The recommended level based on the character's level is highlighted with a lighter
+  <p>To adjust difficulty see <strong>Scenario level adjustment</strong> in <a href="#settings">Settings</a>.</p>
+
+<p>To change the level manually just click on the values and first disable <strong>Automatic level calculation</strong>, afterwards select the corresponding level.<br>
+The recommended level based on the character's level is highlighted with a lighter
     circle if not matching the current level. (To change character levels, see <a href="#updating-character">Updating
       character</a> or additional <a href="#managing-character">Managing character</a>.) For solo level calculation
     select the <strong>Solo</strong> option.</p>
@@ -247,7 +249,7 @@
   <li><strong>Automatic apply conditions</strong> corresponding conditions are automatically applied before and after
     turn, for example when entity has <strong>Wound</strong> it will loose 1 HP on start of it's round [default: true]
   </li>
-  <li><strong>Confirm applicable condidtion</strong> (only when <i>Automatic apply conditions</i> is set) certain
+  <li><strong>Confirm applicable condidtion</strong> (only when <strong>Automatic apply conditions</strong> is set) certain
     conditions need confirmation to be applied, for example when decreasing HP with <strong>Poison</strong> confirm to
     loose 1 extra HP [default: true]
   </li>
@@ -259,7 +261,7 @@
   <li><strong>Active standees</strong> on monsters turn, every standee has an active state, double click on standee to
     mark as done [default: true]</li>
   <li><strong>Random standees</strong> add standees with an unused random number [default: false]</li>
-  <li><strong>Disable standees</strong> Do not display standees (when <i>Hide stats</i> is set, add normal and elite monster separate) [default: false]</li>
+  <li><strong>Disable standees</strong> Do not display standees (when <strong>Hide stats</strong> is set, add normal and elite monster separate) [default: false]</li>
   <li><strong>Zoom Out</strong> </li>
   <li><strong>Zoom In</strong> </li>
   <li><strong>Reset Zoom</strong> Resets the zoom level to the initial value</li>
