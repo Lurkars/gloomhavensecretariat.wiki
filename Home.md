@@ -16,60 +16,8 @@
       href="https://github.com/Lurkars/gloomhavensecretary#install">installed</a>. For usage with multiple clients
     sharing the same game, the server component <a target="_blank"
       href="https://github.com/Lurkars/ghs-server">Gloomhaven Secretary Server</a> is required.</p>
-  <details>
-    <summary>Current Features</summary>
-    <ul>
-      <li> Feature complete for base GH, JOTL, FC and CS (all needs testing, so please <a target="_blank"
-          href="https://github.com/Lurkars/gloomhavensecretary#contributing">contribute</a>!)</li>
-      <li>Tracking:
-        <ul>
-          <li>initiative sorting
-          <li>health automatic exhausting/dead, max values for every level</li>
-          <li>conditions automatic expire + automatic apply (wound, wound_x, regenerate, bane, poison, poison_x, ward,
-            brittle)</li>
-          <li>level, loot, experience of Characters</li>
-          <li>Character Progress level, loot, experience, items, battlegoals, perks</li>
-          <li>Character Attack Modifier Deck including perks (for GH, FC & JOTL)</li>
-          <li>Elements automatic update state</li>
-          <li>Monster Stats</li>
-          <li>Monster Standees</li>
-          <li>Monster Modifier Deck addition of Blesses and Curses, auto-shuffling</li>
-          <li>Monster Ability Cards auto-shuffling, calculated values (separated for normal and elite)</li>
-          <li>Character Summons </li>
-          <li>Scenarios and Sections </li>
-          <li>Party Sheet work in progress</li>
-          <li>Markers (currently Hatchet only) </li>
-        </ul>
-      </li>
-      <li>Eliminating the following physical components:
-        <ul>
-          <li>monster ability cards</li>
-          <li>monster stats sheets</li>
-          <li>monster attack modifier deck</li>
-          <li>damage tokens</li>
-          <li>condition tokens</li>
-          <li>element board, element discs, round tracker, initiative tracker</li>
-          <li>character HP/XP dials</li>
-          <li>character boards</li>
-          <li>character sheets</li>
-          <li>party sheet</li>
-        </ul>
-      </li>
-      <li>
-        Other features:
-        <ul>
-          <li>i18n support</li>
-          <li>PWA for installation on all devices!</li>
-          <li>Synchronize state (+ settings) with GHS Server</li>
-          <li>Permission management for different clients with GHS Server</li>
-          <li>load custom JSON edition data for custom content!</li>
-          <li>edit Monster Attack Modifier and Monster Ability decks (support for Diviner class mechanics): reveal
-            cards, remove cards, re-order cards</li>
-        </ul>
-      </li>
-    </ul>
-  </details>
 
+    <a href="https://github.com/Lurkars/gloomhavensecretary#current-features">Current Features</a>
   <h2 id="basic">Basic Usage</h2>
 
   <p>On first start a new game is created. The current game is saved in the browser, so no game state is lost
