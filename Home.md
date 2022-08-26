@@ -232,10 +232,8 @@
   </li>
   <li><strong>Level bonuses adjustment</strong> Adjustment of the level used for bonuses calculation [default: 0]
   </li>
-  <li><strong>Level bonuses adjustment</strong> Adjustment of the level used for bonuses calculation [default: 0]
-  </li>
   <li><strong>&ge; 5 player rule</strong> (Only visible by &ge; 5 characters) apply Isaac's 5 player rules: Level+2,
-    Bonuses-2 [default: 0]
+    Bonuses-2 [default: true]
   </li>
   <li><strong>Automatic expire conditions</strong> corresponding conditions will automatically removed after the
     figures turn, for example <strong>Strenghen</strong> will be removed after turn [default: true]</li>
