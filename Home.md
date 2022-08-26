@@ -216,41 +216,55 @@
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/menu.svg"></strong> and click the <strong>Settings</strong> button. The following settings are
     available:</p>
 
-  <ul>
-    <li><strong>Show calculated stats</strong> Ability values are calculated with stats, so instead of Attack +1 Attack
-      4 is shown for an Attack value of 3 in the stats [default: true]</li>
-    <li><strong>Add stats values to abilities</strong> Default stats values are added to the ability value, for example
-      a Range value is automatically added to the Attack ability [default: true]</li>
-    <li><strong>Elite standees first</strong> Show elite standees first when ordering standees [default: true]</li>
-    <li><strong>Hide stats</strong> Hide stats of not spawned monster [default: true]</li>
-    <li><strong>Show ability numbers</strong> Show the card number on ability cards [default: true]</li>
-    <li><strong>Automatic scenario level</strong> Automatic set scenario level [default: true]</li>
-    <li><strong>Scenario level adjustment</strong> Adjustment of the scenario level to change difficulty [default: 0]
-    </li>
-    <li><strong>Level bonuses adjustment</strong> Adjustment of the scenario bonuses (gold+XP) level [default: 0]
-    </li>
-    <li><strong>&ge; 5 player rules</strong> When &ge; 5 player, use level+2 and bonuses on level [default: true]
-    </li>
-    <li><strong>Automatic expire conditions</strong> corresponding conditions will automatically removed after the
-      figures turn, for example <strong>Strenghen</strong> will be removed after turn [default: true]</li>
-    <li><strong>Automatic apply conditions</strong> corresponding conditions are automatically applied before and after
-      turn, for example when entity has <strong>Wound</strong> it will loose 1 HP on start of it's round [default: true]
-    </li>
-    <li><strong>Automatic update element state</strong> the element state is automatically changed before each round
-      [default: true]</li>
-    <li><strong>Initiative required</strong> if unchecked, the order of the entities must be set manually with drag&drop
-      [default: true]</li>
-    <li><strong>Random standees</strong> add standees with an unused random number [default: false]</li>
-    <li><strong>Zoom Out</strong> </li>
-    <li><strong>Zoom In</strong> </li>
-    <li><strong>Reset Zoom</strong> Resets the zoom level to the initial value</li>
-    <li><strong>Show hints</strong> Show shortscuts and hints next to the main menu [default: true]</li>
-    <li><strong>Fullscreen</strong> [default: false]</li>
-    <li><strong>Disable column layout</strong> Completely disable two-column layout regardless of zoom and space
-      [default: false]</li>
-    <li><strong>Max. number of undos</strong> [default: 50]</li>
-    <li><strong>Language</strong> [default: English]</li>
-  </ul>
+<ul>
+  <li><strong>Show calculated stats</strong> Ability values are calculated with stats, so instead of Attack +1 Attack
+    4 is shown for an Attack value of 3 in the stats [default: true]</li>
+  <li><strong>Add stats values to abilities</strong> Default stats values are added to the ability value, for example
+    a Range value is automatically added to the Attack ability [default: true]</li>
+  <li><strong>Elite standees first</strong> Show elite standees first when ordering standees [default: true]</li>
+  <li><strong>Hide stats</strong> Hide stats of not spawned monster [default: true]</li>
+  <li><strong>Drag Initiative</strong> Drag over the character image to choose Initiative [default: true]</li>
+  <li><strong>Drag HP</strong> Drag over the hit point label to choose decrease or increase hit points of characters and
+    monsters [default: true]</li>
+  <li><strong>Show ability numbers</strong> Show the card number on ability cards [default: true]</li>
+  <li><strong>Automatic scenario level</strong> Automatic set scenario level [default: true]</li>
+  <li><strong>Scenario level adjustment</strong> Adjustment of the scenario level to change difficulty [default: 0]
+  </li>
+  <li><strong>Level bonuses adjustment</strong> Adjustment of the level used for bonuses calculation [default: 0]
+  </li>
+  <li><strong>Level bonuses adjustment</strong> Adjustment of the level used for bonuses calculation [default: 0]
+  </li>
+  <li><strong>&ge; 5 player rule</strong> (Only visible by &ge; 5 characters) apply Isaac's 5 player rules: Level+2,
+    Bonuses-2 [default: 0]
+  </li>
+  <li><strong>Automatic expire conditions</strong> corresponding conditions will automatically removed after the
+    figures turn, for example <strong>Strenghen</strong> will be removed after turn [default: true]</li>
+  <li><strong>Automatic apply conditions</strong> corresponding conditions are automatically applied before and after
+    turn, for example when entity has <strong>Wound</strong> it will loose 1 HP on start of it's round [default: true]
+  </li>
+  <li><strong>Confirm applicable condidtion</strong> (only when <i>Automatic apply conditions</i> is set) certain
+    conditions need confirmation to be applied, for example when decreasing HP with <strong>Poison</strong> confirm to
+    loose 1 extra HP [default: true]
+  </li>
+  <li><strong>Automatic update element state</strong> the element state is automatically changed before each round
+    [default: true]</li>
+  <li><strong>Initiative required</strong> if unchecked, the order of the entities must be set manually with drag&drop
+    [default: true]</li>
+  <li><strong>Autoscroll</strong> automatic scroll to next active figure [default: true]</li>
+  <li><strong>Active standees</strong> on monsters turn, every standee has an active state, double click on standee to
+    mark as done [default: true]</li>
+  <li><strong>Random standees</strong> add standees with an unused random number [default: false]</li>
+  <li><strong>Disable standees</strong> Do not display standees (when <i>Hide stats</i> is set, add normal and elite monster separate) [default: false]</li>
+  <li><strong>Zoom Out</strong> </li>
+  <li><strong>Zoom In</strong> </li>
+  <li><strong>Reset Zoom</strong> Resets the zoom level to the initial value</li>
+  <li><strong>Show hints</strong> Show shortscuts and hints next to the main menu [default: true]</li>
+  <li><strong>Fullscreen</strong> [default: false]</li>
+  <li><strong>Disable column layout</strong> Completely disable two-column layout regardless of zoom and space
+    [default: false]</li>
+  <li><strong>Max. number of undos</strong> [default: 50]</li>
+  <li><strong>Language</strong> [default: English]</li>
+</ul>
 
   <h3 id="server">Server Connection</h3>
 
