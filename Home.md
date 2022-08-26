@@ -28,7 +28,8 @@
           <li>conditions automatic expire + automatic apply (wound, wound_x, regenerate, bane, poison, poison_x, ward,
             brittle)</li>
           <li>level, loot, experience of Characters</li>
-          <li>Character Progress level, loot, experience, items, battlegoals</li>
+          <li>Character Progress level, loot, experience, items, battlegoals, perks</li>
+          <li>Character Attack Modifier Deck including perks (for GH, FC & JOTL)</li>
           <li>Elements automatic update state</li>
           <li>Monster Stats</li>
           <li>Monster Standees</li>
@@ -36,6 +37,7 @@
           <li>Monster Ability Cards auto-shuffling, calculated values (separated for normal and elite)</li>
           <li>Character Summons </li>
           <li>Scenarios and Sections </li>
+          <li>Party Sheet work in progress</li>
           <li>Markers (currently Hatchet only) </li>
         </ul>
       </li>
@@ -49,7 +51,8 @@
           <li>element board, element discs, round tracker, initiative tracker</li>
           <li>character HP/XP dials</li>
           <li>character boards</li>
-          <li>character sheets (! perks missing for now)</li>
+          <li>character sheets</li>
+          <li>party sheet</li>
         </ul>
       </li>
       <li>
@@ -196,6 +199,12 @@
 
   <p>To end a figures turn click on the figure portrait. The next figure is automatically activated. Alternatively an
     inactive figure's turn can be started by directly clicking on it's portrait.</p>
+
+  <h3 id="draw-attack-modifier">Draw attack modifier</h3>
+
+  <p>The monster's attack modifier deck in on the bottom right on the screen. Click on the undrawn card to draw the next card. The last two drawn cards are next to each other. To view or edit the deck, click on one of the drawn cards.</p>
+
+  <p>The character's attack modifier deck can be opened by clicking on the small attack modifier <img class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/raw/main/src/assets/images/attackmodifier/icon.png"> icon in the middle off the character. The deck openes and handles same as the monster's one. Additional all drawn rolling modifiers will be shown next to each other.<br>To close the deck just click somewhere on the character.</p>
 
   <h3 id="end-round">End round</h3>
 
