@@ -54,9 +54,11 @@
   <p>To adjust difficulty set <strong>Scenario level adjustment</strong> in level menu.</p>
 
 <p>To change the level manually just click on the values and first disable <strong>Automatic level calculation</strong>, afterwards select the corresponding level. The recommended level based on the character's level is highlighted with a lighter
-    circle if not matching the current level. With <strong>Level bonuses adjustment</strong> set adjustment of the level used for bonuses calculation and <strong>&ge; 5 player rule</strong> (Only visible by &ge; 5 characters) apply Isaac's 5 player rules (Level+2,
-    Bonuses-2). (To change character levels, see <a href="#updating-character">Updating
-      character</a> or additional <a href="#managing-character">Managing character</a>.)</p>
+    circle if not matching the current level. (To change character levels, see <a href="#updating-character">Updating
+      character</a> or additional <a href="#managing-character">Managing character</a>.)</p> 
+
+<p>With <strong>Level bonuses adjustment</strong> set adjustment of the level used for bonuses calculation and <strong>&ge; 5 player rule</strong> (Only visible by &ge; 5 characters) apply Isaac's 5 player rules (Level+2,
+    Bonuses-2).</p>
 
 <p>For solo level calculation select the <strong>Solo</strong> option.</p>
 
