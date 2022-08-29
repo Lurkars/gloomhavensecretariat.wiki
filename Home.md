@@ -51,10 +51,11 @@
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/experience.svg"></strong> and <strong>hazardous terrain <img class="icon"
         width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/terrain.svg"></strong> are shown. The scenario level is automatically set based on the added character level.</p>
 
-  <p>To adjust difficulty see <strong>Scenario level adjustment</strong> in <a href="#settings">Settings</a>.</p>
+  <p>To adjust difficulty set <strong>Scenario level adjustment</strong> in level menu.</p>
 
 <p>To change the level manually just click on the values and first disable <strong>Automatic level calculation</strong>, afterwards select the corresponding level. The recommended level based on the character's level is highlighted with a lighter
-    circle if not matching the current level. (To change character levels, see <a href="#updating-character">Updating
+    circle if not matching the current level. With <strong>Level bonuses adjustment</strong> set adjustment of the level used for bonuses calculation and <strong>&ge; 5 player rule</strong> (Only visible by &ge; 5 characters) apply Isaac's 5 player rules (Level+2,
+    Bonuses-2). (To change character levels, see <a href="#updating-character">Updating
       character</a> or additional <a href="#managing-character">Managing character</a>.)</p>
 
 <p>For solo level calculation select the <strong>Solo</strong> option.</p>
@@ -189,14 +190,6 @@
   <li><strong>Hide stats</strong> Hide stats of not spawned monster [default: true]</li>
   <li><strong>Drag Initiative/HP/XP/Loot</strong> Drag support for changing values. To change initiative drag over the character portrait. For hit points, experience and loot drag over the values  [default: true]</li>
   <li><strong>Show ability numbers</strong> Show the card number on ability cards [default: true]</li>
-  <li><strong>Automatic scenario level</strong> Automatic set scenario level [default: true]</li>
-  <li><strong>Scenario level adjustment</strong> Adjustment of the scenario level to change difficulty [default: 0]
-  </li>
-  <li><strong>Level bonuses adjustment</strong> Adjustment of the level used for bonuses calculation [default: 0]
-  </li>
-  <li><strong>&ge; 5 player rule</strong> (Only visible by &ge; 5 characters) apply Isaac's 5 player rules: Level+2,
-    Bonuses-2 [default: true]
-  </li>
   <li><strong>Automatic expire conditions</strong> corresponding conditions will automatically removed after the
     figures turn, for example <strong>Strenghen</strong> will be removed after turn [default: true]</li>
   <li><strong>Automatic apply conditions</strong> corresponding conditions are automatically applied before and after
@@ -218,6 +211,8 @@
   <li><strong>Zoom Out</strong> </li>
   <li><strong>Zoom In</strong> </li>
   <li><strong>Reset Zoom</strong> Resets the zoom level to the initial value</li>
+  <li><strong>Barsize</strong> Set size of header and footer</li>
+  <li><strong>Ability Font Size</strong> Set font size of ability and stats cards</li>
   <li><strong>Show hints</strong> Show shortscuts and hints next to the main menu [default: true]</li>
   <li><strong>Fullscreen</strong> [default: false]</li>
   <li><strong>Disable column layout</strong> Completely disable two-column layout regardless of zoom and space
