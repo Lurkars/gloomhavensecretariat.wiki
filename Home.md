@@ -229,7 +229,7 @@
     public instance is
     available under <code>ghs.champonthis.de/server</code> port <code>443</code> with <code>secure</code> option.</p>
 
-<p>To run your own server, please refer to [GHS Server#How to run](https://github.com/Lurkars/ghs-server#how-to-run).</p>
+<p>To run your own server, please refer to <a href="https://github.com/Lurkars/ghs-server#how-to-run">GHS Server#How to run</a>.</p>
 
   <p>To connect to a running server, open the <strong>Main Menu <img class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/menu.svg"></strong> and
     click on the <strong>Connect to Server</strong> button. In the server menu you need to setup the following fields:
