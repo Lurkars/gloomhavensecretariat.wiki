@@ -227,15 +227,16 @@
 
   <p>To synchronize a game state between multiple clients a separate server component is required to run a server. A
     public instance is
-    available under <code>ghs.champonthis.de/server</code> port <code>443</code> with <code>secure</code> option. To run your own server, please refer to <a href="https://github.com/Lurkars/ghs-server#how-to-run">GHS Server#How to run</a>.</p>
+    available under <code>gloomhaven-secretary.de</code> port <code>8443</code> with <code>secure</code> option. To run your own server, please refer to <a href="https://github.com/Lurkars/ghs-server#how-to-run">GHS Server#How to run</a>.</p>
 
   <p>To connect to a running server, open the <strong>Main Menu <img class="icon" width="20" src="https://github.com/Lurkars/gloomhavensecretary/blob/main/src/assets/images/menu.svg"></strong> and
     click on the <strong>Connect to Server</strong> button. In the server menu you need to setup the following fields:
   </p>
 
   <ul>
-    <li><strong>Url</strong> the url (or IP) of the server [<code>ghs.champonthis.de/server</code>]</li>
-    <li><strong>Port</strong> [<code>443</code>]</li>
+    <li><strong>Url</strong> the url (or IP) of the server [<code>gloomhaven-secretary.de</code>]</li>
+    <li><strong>Port</strong> [<code>8443</code>]</li>
+    <li><strong>Secure</strong> for secure websocket connection [<code>true</code>]</li>
     <li><strong>Password</strong> The password is your unique identifier for the game, you can also generate a random
       UUID for it.</li>
   </ul>
