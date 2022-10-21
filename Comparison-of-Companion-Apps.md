@@ -6,61 +6,62 @@
 
 Please notice, that GHS and XHA are mostly clones/successors of GHH while GFS is as the name suggested not only a companion app, but a full-stack app. So GFS allow playing completely online and having way more features than the other apps (and listed) here like full scenario map support and many more. But since GFS can be also used to replace Companion Apps like GHH, I listed it here.
 
-| Tracking                                                                        | GHS                   | XHA                   | GFS                   | GHH                   |
-| :------------------------------------------------------------------------------ | --------------------- | --------------------- | --------------------- | --------------------- |
-| Track all figures (Character, Monster + Standees, Summons, Objectives, Escorts) | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Track basic data (HP, Conditions)                                               | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Track Initiative (incl. sorting)                                                | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Monster Abilities                                                               | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Scenario Setup (Monster, Objectives, Escorts)                                   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Monster Attack Modifier Deck                                                    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Curse & Bless Attack Modifier                                                   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Ally Attack Modifier Deck                                                       | :heavy_check_mark:    | :heavy_check_mark:    | :no_entry_sign:       | :no_entry_sign:       |
-| Character Attack Modifier Deck                                                  | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Character Perks                                                                 | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Character Scenario XP                                                           | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Character Scenario Gold                                                         | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :heavy_check_mark:    |
-| Character Progress                                                              | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Character Abilities                                                             | :no_entry_sign:       | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Campaign Progress                                                               | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| City- & Road-Events                                                             | :no_entry_sign:       | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Multiple Parties/Campaigns                                                      | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Special Scenario Notes                                                          | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       | :no_entry_sign:       |
-|                                                                                 |                       |                       |                       |                       |
-| **Editions**                                                                    | **GHS**               | **XHA**               | **GFS**               | **GHH**               |
-| Gloomhaven                                                                      | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Forgotten Circles                                                               | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Jaws Of The Lion                                                                | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| The Crimson Scales                                                              | :heavy_check_mark:    | :heavy_check_mark:    | :white_check_mark:[¹] | :no_entry_sign:       |
-| Frosthaven                                                                      | :white_check_mark:[²] | :white_check_mark:[²] | :white_check_mark:[²] | :no_entry_sign:       |
-| Solo Scenarios (for supported Editions)                                         | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :no_entry_sign:       |
-| Seeker Of Xorn                                                                  | :heavy_check_mark:[³] | :heavy_check_mark:    | :no_entry_sign:       | :no_entry_sign:       |
-| Blood and Sand                                                                  | :heavy_check_mark:[³] | :no_entry_sign:       | :no_entry_sign:       | :no_entry_sign:       |
-|                                                                                 |                       |                       |                       |                       |
-| **Additional Features**                                                         | **GHS**               | **XHA**               | **GFS**               | **GHH**               |
-| Synchronize multiple clients                                                    | :heavy_check_mark:[⁴] | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Right Management for clients                                                    | :heavy_check_mark:    | :no_entry_sign:       | :no_entry_sign:       | :no_entry_sign:       |
-| Calculate Abilities (based on stats)                                            | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Add Basic Values to Stats                                                       | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Update Elements                                                                 | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Expire Conditions                                                               | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Apply Conditions                                                                | :heavy_check_mark:    | :no_entry_sign:       | :no_entry_sign:       | :no_entry_sign:       |
-| Sort Standees                                                                   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Random Standees                                                                 | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:    |
-| Active Standees                                                                 | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    | :no_entry_sign:       |
-| Hide Standees                                                                   | :heavy_check_mark:    | :heavy_check_mark:    | :no_entry_sign:       | :heavy_check_mark:    |
-| Drag Values (Initiative, HP, XP, Gold)                                          | :heavy_check_mark:    | :no_entry_sign:       | :no_entry_sign:       | :heavy_check_mark:    |
-| Localization                                                                    | :heavy_check_mark:[⁵] | :no_entry_sign:       | :no_entry_sign:       | :heavy_check_mark:[⁶] |
+| Tracking                                                                        | GHS                                   | XHA                                   | GFS                                   | GHH                                   |
+| :------------------------------------------------------------------------------ | ------------------------------------- | ------------------------------------- | ------------------------------------- | ------------------------------------- |
+| Track all figures (Character, Monster + Standees, Summons, Objectives, Escorts) | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Track basic data (HP, Conditions)                                               | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Track Initiative (incl. sorting)                                                | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Monster Abilities                                                               | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Scenario Setup (Monster, Objectives, Escorts)                                   | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Monster Attack Modifier Deck                                                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Curse & Bless Attack Modifier                                                   | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Ally Attack Modifier Deck                                                       | :heavy_check_mark:                    | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       |
+| Character Attack Modifier Deck                                                  | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Character Perks                                                                 | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Character Scenario XP                                                           | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Character Scenario Gold                                                         | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Character Progress                                                              | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Character Abilities                                                             | :no_entry_sign:                       | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Campaign Progress                                                               | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| City- & Road-Events                                                             | :no_entry_sign:                       | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Multiple Parties/Campaigns                                                      | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Special Scenario Notes                                                          | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       |
+|                                                                                 |                                       |                                       |                                       |                                       |
+| **Editions**                                                                    | **GHS**                               | **XHA**                               | **GFS**                               | **GHH**                               |
+| Gloomhaven                                                                      | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Forgotten Circles                                                               | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Jaws Of The Lion                                                                | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| The Crimson Scales                                                              | :heavy_check_mark:                    | :heavy_check_mark:                    | :white_check_mark:<sup>[1](#f1)</sub> | :no_entry_sign:                       |
+| Frosthaven                                                                      | :white_check_mark:<sup>[2](#f2)</sub> | :white_check_mark:<sup>[2](#f2)</sub> | :white_check_mark:<sup>[2](#f2)</sub> | :no_entry_sign:                       |
+| Solo Scenarios (for supported Editions)                                         | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Seeker Of Xorn                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub> | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       |
+| Blood and Sand                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub> | :no_entry_sign:                       | :no_entry_sign:                       | :no_entry_sign:                       |
+|                                                                                 |                                       |                                       |                                       |                                       |
+| **Additional Features**                                                         | **GHS**                               | **XHA**                               | **GFS**                               | **GHH**                               |
+| Synchronize multiple clients                                                    | :heavy_check_mark:<sup>[4](#f4)</sub> | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Right Management for clients                                                    | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       | :no_entry_sign:                       |
+| Calculate Abilities (based on stats)                                            | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Add Basic Values to Stats                                                       | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Update Elements                                                                 | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Expire Conditions                                                               | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Apply Conditions                                                                | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       | :no_entry_sign:                       |
+| Sort Standees                                                                   | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Random Standees                                                                 | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    | :heavy_check_mark:                    |
+| Active Standees                                                                 | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    | :no_entry_sign:                       |
+| Hide Standees                                                                   | :heavy_check_mark:                    | :heavy_check_mark:                    | :no_entry_sign:                       | :heavy_check_mark:                    |
+| Drag Values (Initiative, HP, XP, Gold)                                          | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       | :heavy_check_mark:                    |
+| Absent Characters                                                               | :heavy_check_mark:                    | :no_entry_sign:                       | :no_entry_sign:                       | :no_entry_sign:                       |
+| Localization                                                                    | :heavy_check_mark:<sup>[5](#f5)       | :no_entry_sign:                       | :no_entry_sign:                       | :heavy_check_mark:<sup>[6](#f6)</sub> |
 
 
-[1]: Not all scenarios available yet, but WIP
+<a id="f1">[1]</a>: Not all scenarios available yet, but WIP
 
-[2]: Only starter characters available yet
+<a id="f2">[2]</a>: Only starter characters available yet
 
-[3]: Need to be enabled in **Data Management** Menu
+<a id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
 
-[4]: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server)
+<a id="f4">[4]</a>: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server)
 
-[5]: Support for English, German and French
+<a id="f5">[5]:</a> Support for English, German and French
 
-[6]: Many languages supported, but not everything translated
+<a id="f6">[6]</a>: Many languages supported, but not everything translated
