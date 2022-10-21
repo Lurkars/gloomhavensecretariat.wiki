@@ -1,7 +1,7 @@
 ## A comparison table of the most popular Gloomhaven Companions Apps
 - [Gloomhaven Secretary](https://gloomhaven-secretary.de) (GHS)
 - [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (XHA)
-- [Gloomhaven Fullstack](https://gloomhaven.smigiel.us) (GFS)
+- [Gloomhaven Full Stack](https://gloomhaven.smigiel.us) (GFS)
 - [Gloomhaven Helper](http://esotericsoftware.com/gloomhaven-helper) (GHH) \[discontinued\]
 
 Please notice, that GHS and XHA are mostly clones/successors of GHH while GFS is as the name suggested not only a companion app, but a full-stack app. So GFS allow playing completely online and having way more features than the other apps (and listed) here like full scenario map support and many more. But since GFS can be also used to replace Companion Apps like GHH, I listed it here.
