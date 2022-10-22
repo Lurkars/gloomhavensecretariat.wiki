@@ -40,7 +40,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | **Additional Features**                                                         | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
 | Synchronize multiple clients                                                    | :heavy_check_mark:<sup>[4](#f4)</sub>                       | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Right Management for clients                                                    | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
-| Undo/Redo function                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
+| Undo/Redo function                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:<sup>[13](#f13)</sub>   | :heavy_check_mark:                      |
 | Calculate Abilities (based on stats)                                            | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Add Basic Values to Stats                                                       | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Update Elements                                                                 | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
@@ -52,11 +52,12 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | Active Standees                                                                 | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Hide Standees                                                                   | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 | Drag Values (Initiative, HP, XP, Gold)                                          | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :heavy_check_mark:                      |
-| Absent Characters                                                               | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
-| Localization                                                                    | :heavy_check_mark:<sup>[5](#f5)                             | :no_entry_sign:                           | :no_entry_sign:                           | :heavy_check_mark:<sup>[6](#f6)</sub>   |
-| support >= 5 Players rules                                                      | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | play without initiative required                                                | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 | Automatic level caluclation                                                     | :heavy_check_mark:                                          | :white_check_mark:<sup>[12](#f12)</sub>   | :heavy_check_mark:                        | :white_check_mark:<sup>[12](#f12)</sub> |
+| support ≥ 5 Players rules                                                       | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
+| Absent Characters                                                               | :heavy_check_mark:                                          | :no_entry_sign:                           | :white_check_mark:                        | :no_entry_sign:                         |
+| Localization                                                                    | :heavy_check_mark:<sup>[5](#f5)                             | :no_entry_sign:                           | :no_entry_sign:                           | :white_check_mark:<sup>[6](#f6)</sub>   |
+| Offline Support                                                                 | :white_check_mark:<sup>[10](#f10)</sub>                     | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
 | **Devices**                                                                     | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
 | Web                                                                             | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:<sup>[8](#f8)</sub>      |
@@ -81,11 +82,11 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 
 <a href="#f3"  id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
 
-<a href="#f4"  id="f4">[4]</a>: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server)
+<a href="#f4"  id="f4">[4]</a>: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server), public instance available
 
-<a href="#f5"  id="f5">[5]:</a> Support for English, German and French
+<a href="#f5"  id="f5">[5]:</a> Support for English, German and French (missing translations for CS and FH)
 
-<a href="#f6"  id="f6">[6]</a>: Many languages supported, but not everything translated
+<a href="#f6"  id="f6">[6]</a>: Many languages supported, but many label missing: English, Czech, Hungarian, French, German, Italian, Japanese, Korean, Polish, Portugues, Russian, Spanish
 
 <a href="#f7"  id="f7">[7]</a>: As web application available
 
@@ -98,4 +99,6 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 <a href="#f11"  id="f11">[11]</a>: Electron Builds not well tested
 
 <a href="#f12" id="f12">[12]</a>: Level only shown, must be set manually
+
+<a href="#f13" id="f12">[13]</a>: Unlimitied Undo/Redo
 
