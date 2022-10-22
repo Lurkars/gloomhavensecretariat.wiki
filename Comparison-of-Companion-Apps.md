@@ -1,6 +1,6 @@
 ## A comparison table of the most popular Gloomhaven Companions Apps
 
-This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretary*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me!
+This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretary*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me! 
 
 - [Gloomhaven Secretary](https://gloomhaven-secretary.de) (*GHS*)
 - [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (*XHA*)
@@ -8,6 +8,8 @@ This is a comparison of popular companion apps. Since it's created by the author
 - [Gloomhaven Helper](http://esotericsoftware.com/gloomhaven-helper) (*GHH*) \[discontinued\]
 
 Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while *GHFS* is as the name suggested not only a companion app, but a full-stack app. So *GHFS* allow playing completely online and having way more features than the other apps (and listed here) like full scenario map support and many more (see [gloomhaven.smigiel.us/#features](https://gloomhaven.smigiel.us/#features)). But since *GHFS* can be also used to replace Companion Apps like *GHH*, I listed it here.
+
+> This is **not** a comparison of **usability**, **performance** or any **visuals**, so personal taste and expectation may differ from just a table listing features!  
 
 | Tracking                                                                        | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | :------------------------------------------------------------------------------ | :---------------------------------------------------------- | :---------------------------------------- | :---------------------------------------- | :-------------------------------------- |
@@ -58,7 +60,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | play without initiative required                                                | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 | Automatic level caluclation                                                     | :heavy_check_mark:                                          | :white_check_mark:<sup>[12](#f12)</sub>   | :heavy_check_mark:                        | :white_check_mark:<sup>[12](#f12)</sub> |
 | support ≥ 5 Players rules                                                       | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
-| Absent Characters                                                               | :heavy_check_mark:                                          | :no_entry_sign:                           | :white_check_mark:                        | :no_entry_sign:                         |
+| Absent Characters                                                               | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Localization                                                                    | :heavy_check_mark:<sup>[5](#f5)                             | :no_entry_sign:                           | :no_entry_sign:                           | :white_check_mark:<sup>[6](#f6)</sub>   |
 | Offline Support                                                                 | :white_check_mark:<sup>[10](#f10)</sub>                     | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
@@ -67,8 +69,8 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | Windows                                                                         | :heavy_check_mark:<sup>[7](#f7) [10](#f10) [11](#f11)</sub> | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
 | MacOS                                                                           | :heavy_check_mark:<sup>[7](#f7) [10](#f10) [11](#f11)</sub> | :white_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
 | Linux                                                                           | :heavy_check_mark:<sup>[7](#f7) [10](#f10) [11](#f11)</sub> | :no_entry_sign:                           | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
-| Android                                                                         | :heavy_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
-| iOS                                                                             | :heavy_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :no_entry_sign:<sup>[8](#f8)</sub>      |
+| Android                                                                         | :white_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
+| iOS                                                                             | :white_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :no_entry_sign:<sup>[8](#f8)</sub>      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
 | **Contribution**                                                                | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | OpenSource License                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
