@@ -69,6 +69,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | **Contribution**                                                                | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
 | OpenSource License                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
 | Custom Content                                                                  | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
+| Monster Editor (Stats + Abilities)                                              | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 
 <a id="f1.1">[1.1]</a>: Special Attackmodifier Rules and Perks missing
 
