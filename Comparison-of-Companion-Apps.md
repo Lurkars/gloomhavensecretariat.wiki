@@ -73,7 +73,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | iOS                                                                             | :white_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :no_entry_sign:<sup>[8](#f8)</sub>      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
 | **Contribution**                                                                | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
-| OpenSource License                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
+| OpenSource License                                                              | :heavy_check_mark:<sup>[14](#f14)</sub>                     | :heavy_check_mark:<sup>[15](#f15)</sub>   | :no_entry_sign:                           | :no_entry_sign:                         |
 | Custom Content                                                                  | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 | Monster Editor (Stats + Abilities)                                              | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 
@@ -107,3 +107,6 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 
 <a href="#f13" id="f12">[13]</a>: Unlimitied Undo/Redo
 
+<a href="#f14" id="f14">[14]</a>: [Source Code](https://github.com/Lurkars/gloomhavensecretary) ([AGPL 3.0](https://github.com/Lurkars/gloomhavensecretary/blob/main/LICENSE))
+
+<a href="#f15" id="f15">[15]</a>: [Source Code](https://github.com/Tarmslitaren/FrosthavenAssistant) ([AGPL 3.0](https://github.com/Tarmslitaren/FrosthavenAssistant/blob/main/LICENCE))
