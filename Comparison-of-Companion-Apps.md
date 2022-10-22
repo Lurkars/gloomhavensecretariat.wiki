@@ -4,7 +4,7 @@
 - [Gloomhaven Full Stack](https://gloomhaven.smigiel.us) (GHFS)
 - [Gloomhaven Helper](http://esotericsoftware.com/gloomhaven-helper) (GHH) \[discontinued\]
 
-Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS is as the name suggested not only a companion app, but a full-stack app. So GHFS allow playing completely online and having way more features than the other apps (and listed) here like full scenario map support and many more. But since GHFS can be also used to replace Companion Apps like GHH, I listed it here.
+Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS is as the name suggested not only a companion app, but a full-stack app. So GHFS allow playing completely online and having way more features than the other apps (and listed) here like full scenario map support and many more (see [gloomhaven.smigiel.us/#features](https://gloomhaven.smigiel.us/#features)). But since GHFS can be also used to replace Companion Apps like GHH, I listed it here.
 
 | Tracking                                                                        | GHS                                                         | XHA                                       | GHFS                                      | GHH                                     |
 | :------------------------------------------------------------------------------ | :---------------------------------------------------------- | :---------------------------------------- | :---------------------------------------- | :-------------------------------------- |
