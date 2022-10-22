@@ -1,15 +1,15 @@
 ## A comparison table of the most popular Gloomhaven Companions Apps
 
-This is a comparison of popular companion apps. Since it's created by the author of Gloomhaven Secretary, it may not be objective. If you want to have features listed here that are missing, feel free to contact me!
+This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretary*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me!
 
-- [Gloomhaven Secretary](https://gloomhaven-secretary.de) (GHS)
-- [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (XHA)
-- [Gloomhaven Full Stack](https://gloomhaven.smigiel.us) (GHFS)
-- [Gloomhaven Helper](http://esotericsoftware.com/gloomhaven-helper) (GHH) \[discontinued\]
+- [Gloomhaven Secretary](https://gloomhaven-secretary.de) (*GHS*)
+- [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (*XHA*)
+- [Gloomhaven Full Stack](https://gloomhaven.smigiel.us) (*GHFS*)
+- [Gloomhaven Helper](http://esotericsoftware.com/gloomhaven-helper) (*GHH*) \[discontinued\]
 
-Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS is as the name suggested not only a companion app, but a full-stack app. So GHFS allow playing completely online and having way more features than the other apps (and listed) here like full scenario map support and many more (see [gloomhaven.smigiel.us/#features](https://gloomhaven.smigiel.us/#features)). But since GHFS can be also used to replace Companion Apps like GHH, I listed it here.
+Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while *GHFS* is as the name suggested not only a companion app, but a full-stack app. So *GHFS* allow playing completely online and having way more features than the other apps (and listed here) like full scenario map support and many more (see [gloomhaven.smigiel.us/#features](https://gloomhaven.smigiel.us/#features)). But since *GHFS* can be also used to replace Companion Apps like *GHH*, I listed it here.
 
-| Tracking                                                                        | GHS                                                         | XHA                                       | GHFS                                      | GHH                                     |
+| Tracking                                                                        | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | :------------------------------------------------------------------------------ | :---------------------------------------------------------- | :---------------------------------------- | :---------------------------------------- | :-------------------------------------- |
 | Track all figures (Character, Monster + Standees, Summons, Objectives, Escorts) | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Track basic data (HP, Conditions)                                               | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
@@ -30,7 +30,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | Multiple Parties/Campaigns                                                      | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Special Scenario Rules/Notes                                                    | :no_entry_sign:                                             | :heavy_check_mark:                        | :heavy_check_mark:                        | :no_entry_sign:                         |
 |                                                                                 |                                                             |                                           |                                           |                                         |
-| **Editions**                                                                    | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
+| **Editions**                                                                    | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | Gloomhaven                                                                      | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Forgotten Circles (including Diviner Mechanics)                                 | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Jaws Of The Lion                                                                | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
@@ -40,7 +40,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | Seeker Of Xorn                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
 | Blood and Sand                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 |                                                                                 |                                                             |                                           |                                           |                                         |
-| **Additional Features**                                                         | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
+| **Additional Features**                                                         | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | Synchronize multiple clients                                                    | :heavy_check_mark:<sup>[4](#f4)</sub>                       | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Right Management for clients                                                    | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 | Undo/Redo function                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:<sup>[13](#f13)</sub>   | :heavy_check_mark:                      |
@@ -62,7 +62,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | Localization                                                                    | :heavy_check_mark:<sup>[5](#f5)                             | :no_entry_sign:                           | :no_entry_sign:                           | :white_check_mark:<sup>[6](#f6)</sub>   |
 | Offline Support                                                                 | :white_check_mark:<sup>[10](#f10)</sub>                     | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
-| **Devices**                                                                     | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
+| **Devices**                                                                     | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | Web                                                                             | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:<sup>[8](#f8)</sub>      |
 | Windows                                                                         | :heavy_check_mark:<sup>[7](#f7) [10](#f10) [11](#f11)</sub> | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
 | MacOS                                                                           | :heavy_check_mark:<sup>[7](#f7) [10](#f10) [11](#f11)</sub> | :white_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
@@ -70,7 +70,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | Android                                                                         | :heavy_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :white_check_mark:<sup>[9](#f9)</sub>   |
 | iOS                                                                             | :heavy_check_mark:<sup>[7](#f7) [10](#f10)</sub>            | :heavy_check_mark:                        | :white_check_mark:<sup>[7](#f7)</sub>     | :no_entry_sign:<sup>[8](#f8)</sub>      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
-| **Contribution**                                                                | **GHS**                                                     | **XHA**                                   | **GHFS**                                  | **GHH**                                 |
+| **Contribution**                                                                | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | OpenSource License                                                              | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
 | Custom Content                                                                  | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 | Monster Editor (Stats + Abilities)                                              | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
@@ -85,7 +85,7 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 
 <a href="#f3"  id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
 
-<a href="#f4"  id="f4">[4]</a>: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server), public instance available
+<a href="#f4"  id="f4">[4]</a>: Need seperate server component [*GHS* Server](https://github.com/Lurkars/*GHS*-server), public instance available
 
 <a href="#f5"  id="f5">[5]:</a> Support for English, German and French (missing translations for CS and FH)
 
