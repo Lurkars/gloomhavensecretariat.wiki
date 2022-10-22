@@ -71,31 +71,31 @@ Please notice, that GHS and XHA are mostly clones/successors of GHH while GHFS i
 | Custom Content                                                                  | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 | Monster Editor (Stats + Abilities)                                              | :heavy_check_mark:                                          | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
 
-<a id="f1.1">[1.1]</a>: Special Attackmodifier Rules and Perks missing
+<a href="#f1.1"  id="f1.1">[1.1]</a>: Special Attackmodifier Rules and Perks missing
 
-<a id="f1.2">[1.2]</a>: Only Scenarios, Characters and Monster
+<a href="#f1.2"  id="f1.2">[1.2]</a>: Only Scenarios, Characters and Monster
 
-<a id="f1.3">[1.3]</a>: Not all scenarios available yet, but WIP, some Attackmodifier Rules missing
+<a href="#f1.3"  id="f1.3">[1.3]</a>: Not all scenarios available yet, but WIP, some Attackmodifier Rules missing
 
-<a id="f2">[2]</a>: Only starter characters available yet
+<a href="#f2"  id="f2">[2]</a>: Only starter characters available yet
 
-<a id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
+<a href="#f3"  id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
 
-<a id="f4">[4]</a>: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server)
+<a href="#f4"  id="f4">[4]</a>: Need seperate server component [GHS Server](https://github.com/Lurkars/ghs-server)
 
-<a id="f5">[5]:</a> Support for English, German and French
+<a href="#f5"  id="f5">[5]:</a> Support for English, German and French
 
-<a id="f6">[6]</a>: Many languages supported, but not everything translated
+<a href="#f6"  id="f6">[6]</a>: Many languages supported, but not everything translated
 
-<a id="f7">[7]</a>: As web application available
+<a href="#f7"  id="f7">[7]</a>: As web application available
 
-<a id="f8">[8]</a>: Not available anymore
+<a href="#f8"  id="f8">[8]</a>: Not available anymore
 
-<a id="f9">[9]</a>: Not officially available anymore
+<a href="#f9"  id="f9">[9]</a>: Not officially available anymore
 
-<a id="f10">[10]</a>: Installable as PWA
+<a href="#f10"  id="f10">[10]</a>: Installable as PWA
 
-<a id="f11">[11]</a>: Electron Builds not well tested
+<a href="#f11"  id="f11">[11]</a>: Electron Builds not well tested
 
-<a id="f12">[12]</a>: Level only shown, must be set manually
+<a href="#f12" id="f12">[12]</a>: Level only shown, must be set manually
 
