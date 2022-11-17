@@ -37,7 +37,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | Forgotten Circles (including Diviner Mechanics)                                 | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Jaws Of The Lion                                                                | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | The Crimson Scales                                                              | :white_check_mark:<sup>[1.1](#f1.1)</sub>                   | :white_check_mark:<sup>[1.2](#f1.2)</sub> | :white_check_mark:<sup>[1.3](#f1.3)</sub> | :no_entry_sign:                         |
-| Frosthaven                                                                      | :white_check_mark:<sup>[2](#f2)</sub>                       | :white_check_mark:<sup>[2](#f2)</sub>     | :white_check_mark:<sup>[2](#f2)</sub>     | :no_entry_sign:                         |
+| Frosthaven                                                                      | :white_check_mark:<sup>[2.1](#f2.1)</sub>                   | :white_check_mark:<sup>[2.2](#f2.2)</sub> | :white_check_mark:<sup>[2.3](#f2.3)</sub> | :no_entry_sign:                         |
 | Solo Scenarios (for supported Editions)                                         | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Seeker Of Xorn                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
 | Blood and Sand                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
@@ -62,7 +62,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | support ≥ 5 Players rules                                                       | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Absent Characters                                                               | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Localization                                                                    | :heavy_check_mark:<sup>[5](#f5)                             | :no_entry_sign:                           | :no_entry_sign:                           | :white_check_mark:<sup>[6](#f6)</sub>   |
-| Offline Support                                                                 | :white_check_mark:<sup>[10](#f10)</sub>                     | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
+| Offline Support                                                                 | :heavy_check_mark:<sup>[10](#f10) [11](#f11)</sub>          | :heavy_check_mark:                        | :no_entry_sign:                           | :heavy_check_mark:                      |
 |                                                                                 |                                                             |                                           |                                           |                                         |
 | **Devices**                                                                     | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
 | Web                                                                             | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:<sup>[8](#f8)</sub>      |
@@ -83,7 +83,11 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 
 <a href="#f1.3"  id="f1.3">[1.3]</a>: Not all scenarios available yet, but WIP, some Attackmodifier Rules missing
 
-<a href="#f2"  id="f2">[2]</a>: Only starter characters available yet
+<a href="#f2.1"  id="f2.1">[2.1]</a>: Scenario/Section Data, Special Attackmodifier Rules and Perks missing
+
+<a href="#f2.2"  id="f2.2">[2.2]</a>: Only starter characters available yet, other data coming soon
+
+<a href="#f2.3"  id="f2.3">[2.3]</a>: Only starter characters available yet
 
 <a href="#f3"  id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
 
