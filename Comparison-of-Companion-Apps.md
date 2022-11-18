@@ -85,7 +85,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 
 <a href="#f2.1"  id="f2.1">[2.1]</a>: Scenario/Section Data, Special Attackmodifier Rules and Perks missing
 
-<a href="#f2.2"  id="f2.2">[2.2]</a>: Only starter characters available yet, other data coming soon
+<a href="#f2.2"  id="f2.2">[2.2]</a>: Scenario/Section Data missing
 
 <a href="#f2.3"  id="f2.3">[2.3]</a>: Only starter characters available yet
 
