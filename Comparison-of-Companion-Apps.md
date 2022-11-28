@@ -30,6 +30,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | Campaign Progress                                                               | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | City- & Road-Events                                                             | :no_entry_sign:                                             | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Multiple Parties/Campaigns                                                      | :heavy_check_mark:                                          | :no_entry_sign:                           | :heavy_check_mark:                        | :no_entry_sign:                         |
+| Loot Deck                                                                       | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
 | Special Scenario Rules/Notes                                                    | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :no_entry_sign:                         |
 |                                                                                 |                                                             |                                           |                                           |                                         |
 | **Editions**                                                                    | *GHS*                                                       | *XHA*                                     | *GHFS*                                    | *GHH*                                   |
@@ -37,7 +38,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 | Forgotten Circles (including Diviner Mechanics)                                 | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Jaws Of The Lion                                                                | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | The Crimson Scales                                                              | :white_check_mark:<sup>[1.1](#f1.1)</sub>                   | :white_check_mark:<sup>[1.2](#f1.2)</sub> | :white_check_mark:<sup>[1.3](#f1.3)</sub> | :no_entry_sign:                         |
-| Frosthaven                                                                      | :white_check_mark:<sup>[2.1](#f2.1)</sub>                   | :white_check_mark:<sup>[2.2](#f2.2)</sub> | :white_check_mark:<sup>[2.3](#f2.3)</sub> | :no_entry_sign:                         |
+| Frosthaven                                                                      | :white_check_mark:<sup>[2.1](#f2.1)</sub>                   | :heavy_check_mark:                        | :white_check_mark:<sup>[2.3](#f2.3)</sub> | :no_entry_sign:                         |
 | Solo Scenarios (for supported Editions)                                         | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Seeker Of Xorn                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :heavy_check_mark:                        | :no_entry_sign:                           | :no_entry_sign:                         |
 | Blood and Sand                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :no_entry_sign:                           | :no_entry_sign:                           | :no_entry_sign:                         |
@@ -83,9 +84,7 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 
 <a href="#f1.3"  id="f1.3">[1.3]</a>: Not all scenarios available yet, but WIP, some Attackmodifier Rules missing
 
-<a href="#f2.1"  id="f2.1">[2.1]</a>: Scenario/Section Data, Special Attackmodifier Rules and Perks missing
-
-<a href="#f2.2"  id="f2.2">[2.2]</a>: Scenario/Section Data missing
+<a href="#f2.1"  id="f2.1">[2.1]</a>: Special Attackmodifier Rules and Perks missing
 
 <a href="#f2.3"  id="f2.3">[2.3]</a>: Only starter characters available yet
 
