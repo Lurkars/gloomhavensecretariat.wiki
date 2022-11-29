@@ -1,8 +1,8 @@
 ## A comparison table of the most popular Gloomhaven Companions Apps
 
-This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretary*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me! 
+This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretariat*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me! 
 
-- [Gloomhaven Secretary](https://gloomhaven-secretary.de) (*GHS*)
+- [Gloomhaven Secretariat](https://gloomhaven-secretary.de) (*GHS*)
 - [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (*XHA*)
 - [Gloomhaven Full Stack](https://gloomhaven.smigiel.us) (*GHFS*)
 - [Gloomhaven Helper](http://esotericsoftware.com/gloomhaven-helper) (*GHH*) \[discontinued\]
@@ -110,6 +110,6 @@ Please notice, that *GHS* and *XHA* are mostly clones/successors of *GHH* while 
 
 <a href="#f13" id="f12">[13]</a>: Unlimitied Undo/Redo
 
-<a href="#f14" id="f14">[14]</a>: [Source Code](https://github.com/Lurkars/gloomhavensecretary) ([AGPL 3.0](https://github.com/Lurkars/gloomhavensecretary/blob/main/LICENSE))
+<a href="#f14" id="f14">[14]</a>: [Source Code](https://github.com/Lurkars/gloomhavensecretariat) ([AGPL 3.0](https://github.com/Lurkars/gloomhavensecretariat/blob/main/LICENSE))
 
 <a href="#f15" id="f15">[15]</a>: [Source Code](https://github.com/Tarmslitaren/FrosthavenAssistant) ([AGPL 3.0](https://github.com/Tarmslitaren/FrosthavenAssistant/blob/main/LICENCE))
