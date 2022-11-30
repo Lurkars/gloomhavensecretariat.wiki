@@ -5,7 +5,7 @@
 
 Since I got a troll comment about Secretary may be sexist, I thought more about it. So Gloomhaven Secretary becomes Gloomhaven Secretariat!
 
-I got late to the Gloomhaven community, so I was not into any flame wars about the cultural consultant story. But I really like people aware and also this came up in this good <a href="https://www.newyorker.com/culture/culture-desk/a-board-game-auteur-makes-his-next-move" target="_blank">The New Yorker article</a>. I am very happy that a creator of a game I love also has a standing I can support.
+I got late to the Gloomhaven community, so I was not into any flame wars about the cultural consultant story. But I really like people being aware and also this came up in this good <a href="https://www.newyorker.com/culture/culture-desk/a-board-game-auteur-makes-his-next-move" target="_blank">The New Yorker article</a>, I am very happy that a creator of a game I love also has a standing I can support.
 
 So to clarify, since I am a stupid German, I just translated the German word "Sektretär" to secretary in the sense of the furniture (besides "Sekretär" is also the male secretary). I did not thought about other interpretations. In the end I don't care about if someone really thought about this or not as I don't care much about the name anyways. Maybe it was just the troll try to trigger me, maybe someone felt offended but didn't want to draw attention. In the end, I like giving the trolls what they want on a tray, that's my answer. Important is what the app does, important it that it works and now I don't even need to change the acronym.
 
