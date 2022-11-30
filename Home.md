@@ -1,1 +1,17 @@
 <a href="https://help.gloomhaven-secretary.de">Go to Help page at help.gloomhaven-secretary.de</a>
+
+<details>
+<summary><strong>Wasn't this called 'Secretary' before?</strong></summary>
+
+Since I got a troll comment about Secretary may be sexist, I thought more about it. So Gloomhaven Secretary becomes Gloomhaven Secretariat!
+
+I got late to the Gloomhaven community, so I was not into any flame wars about the cultural consultant story. But I really like people aware and also this came up in this good <a href="https://www.newyorker.com/culture/culture-desk/a-board-game-auteur-makes-his-next-move" target="_blank">The New Yorker article</a>. I am very happy that a creator of a game I love also has a standing I can support.
+
+So to clarify, since I am a stupid German, I just translated the German word "Sektretär" to secretary in the sense of the furniture (besides "Sekretär" is also the male secretary). I did not thought about other interpretations. In the end I don't care about if someone really thought about this or not as I don't care much about the name anyways. Maybe it was just the troll try to trigger me, maybe someone felt offended but didn't want to draw attention. In the end, I like giving the trolls what they want on a tray, that's my answer. Important is what the app does, important it that it works and now I don't even need to change the acronym.
+
+So I just think: no one gets hurt by renaming my app. And since no one gets hurt, it doesn't matter if it's stupid or aware. I just didn't thought about it before, I did now. And I hope we can just stay 🌈. Keep this community as nice as I experience it most of the time!
+
+Disclaimer: I didn't purchase a new domain now, so that still stays.
+
+Have fun playing, enjoy life, peace out, sincerely Lurkars
+</details>
