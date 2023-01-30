@@ -1,5 +1,3 @@
-# Data Progression
-
 To avoid error reporting on incomplete data, here is the current state for all editions
 
 |          **Edition** |   **Characters**   | **Char. Perks/AM Deck** | **Scenarios/Sections** |                    **Special Rules**                     |               **Rooms/Automatic Standees**                |
