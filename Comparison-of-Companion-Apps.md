@@ -2,7 +2,7 @@
 
 This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretariat*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me! 
 
-- [Gloomhaven Secretariat](https://gloomhaven-secretary.de) (*GHS*)
+- [Gloomhaven Secretariat](https://gloomhaven-secretariat.de) (*GHS*)
 - [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (*XHA*)
 - [Frosthaven Official Companion](https://cephalofair.com/blogs/blog/frosthaven-official-companion-app-now-available) (*FOC*)
 - [Gloomhaven Full Stack](https://gloomhaven.smigiel.us) (*GHFS*)
