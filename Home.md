@@ -11,7 +11,5 @@ So to clarify, since I am a stupid German, I just translated the German word "Se
 
 So I just think: no one gets hurt by renaming my app. And since no one gets hurt, it doesn't matter if it's stupid or aware. I just didn't thought about it before, I did now. And I hope we can just stay 🌈. Keep this community as nice as I experience it most of the time!
 
-Disclaimer: I didn't purchase a new domain for now, so that still stays a while 🤷.
-
 Have fun playing, enjoy life, peace out, sincerely Lurkars
 </details>
