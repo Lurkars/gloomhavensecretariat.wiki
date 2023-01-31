@@ -1,6 +1,6 @@
 ## A comparison table of the most popular Gloomhaven Companions Apps
 
-This is a comparison of popular companion apps. Since it's created by the author of *Gloomhaven Secretariat*, it may not be objective. If you want to have features listed here that are missing, feel free to contact me! 
+This is a comparison of popular companion apps. Since this is created by the author of *Gloomhaven Secretariat*, it's biased. If you want to have features listed here that are missing, feel free to contact me! 
 
 - [Gloomhaven Secretariat](https://gloomhaven-secretariat.de) (*GHS*)
 - [X-Haven Assistant](https://github.com/Tarmslitaren/FrosthavenAssistant) (*XHA*)
