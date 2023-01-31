@@ -1,4 +1,4 @@
-<a href="https://help.gloomhaven-secretary.de">Go to Help page at help.gloomhaven-secretary.de</a>
+<a href="https://help.gloomhaven-secretary.de">Go to Help page at help.gloomhaven-secretariat.de</a>
 
 <details>
 <summary><strong>Wasn't this called 'Secretary' before?</strong></summary>
