@@ -38,7 +38,7 @@ Please notice, that *GHS*, *XHA* and *FOC* are mostly clones/successors of *GHH*
 | Gloomhaven                                                                      | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                       | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Forgotten Circles (including Diviner Mechanics)                                 | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                       | :heavy_check_mark:                        | :heavy_check_mark:                      |
 | Jaws Of The Lion                                                                | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                       | :heavy_check_mark:                        | :heavy_check_mark:                      |
-| Frosthaven                                                                      | :heavy_check_mark:                                          | :heavy_check_mark:                        | :heavy_check_mark:                    | :white_check_mark:<sup>[2.1](#f2.1)</sub> | :no_entry_sign:                         |
+| Frosthaven                                                                      | :heavy_check_mark:<sup>[2.1](#f2.1)</sub>                   | :heavy_check_mark:                        | :heavy_check_mark:                    | :heavy_check_mark:<sup>[2.2](#f2.2)</sub> | :no_entry_sign:                         |
 | The Crimson Scales                                                              | :white_check_mark:<sup>[1.1](#f1.1)</sub>                   | :white_check_mark:<sup>[1.2](#f1.2)</sub> | :no_entry_sign:                       | :white_check_mark:<sup>[1.3](#f1.3)</sub> | :no_entry_sign:                         |
 | Solo Scenarios (for supported Editions)                                         | :heavy_check_mark:                                          | :heavy_check_mark:                        | :no_entry_sign:                       | :heavy_check_mark:                        | :no_entry_sign:                         |
 | Seeker Of Xorn                                                                  | :heavy_check_mark:<sup>[3](#f3)</sub>                       | :heavy_check_mark:                        | :no_entry_sign:                       | :no_entry_sign:                           | :no_entry_sign:                         |
@@ -93,7 +93,9 @@ Please notice, that *GHS*, *XHA* and *FOC* are mostly clones/successors of *GHH*
 
 <a href="#f1.3"  id="f1.3">[1.3]</a>: Not all scenarios available yet, but WIP, some Attackmodifier Rules missing
 
-<a href="#f2.1"  id="f2.1">[2.1]</a>: Only starter characters available yet
+<a href="#f2.1"  id="f2.1">[2.1]</a>: some room and special rules data not complete, but fully playable
+
+<a href="#f2.2"  id="f2.2">[2.2]</a>: Some special rules and setups missing, but fully playable
 
 <a href="#f3"  id="f3">[3]</a>: Need to be enabled in **Data Management** Menu
 
