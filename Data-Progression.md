@@ -6,7 +6,7 @@ To avoid error reporting on incomplete data, here is the current state for all e
 |   *Jaws Of The Lion* | :heavy_check_mark: |   :heavy_check_mark:    |   :heavy_check_mark:   |                    :heavy_check_mark:                    |                    :heavy_check_mark:                     |
 |  *Forgotten Circles* | :heavy_check_mark: |   :heavy_check_mark:    |   :heavy_check_mark:   | :heavy_check_mark:: #97-109<br>:white_check_mark::others | :heavy_check_mark:: #97-109<br>:white_check_mark:: others |
 | *The Crimson Scales* | :heavy_check_mark: |   :white_check_mark:    |   :heavy_check_mark:   |                    :white_check_mark:                    |                    :white_check_mark:                     |
-|         *Frosthaven* | :heavy_check_mark: |   :white_check_mark:    |   :heavy_check_mark:   |   :heavy_check_mark:: #0-10<br>:no_entry_sign::others    |   :heavy_check_mark:: #0-10<br>:no_entry_sign:: others    |
+|         *Frosthaven* | :heavy_check_mark: |   :white_check_mark:    |   :heavy_check_mark:   |   :heavy_check_mark:: #0-17+some<br>:no_entry_sign::others    |   :heavy_check_mark:: #0-17+some<br>:no_entry_sign:: others    |
 |     *Trail Of Ashes* |  :no_entry_sign:   |     :no_entry_sign:     |    :no_entry_sign:     |                     :no_entry_sign:                      |                      :no_entry_sign:                      |
 
 - :heavy_check_mark: `complete`
