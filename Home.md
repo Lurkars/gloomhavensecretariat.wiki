@@ -1,6 +1,14 @@
 <a href="https://help.gloomhaven-secretariat.de">Go to Help page at help.gloomhaven-secretariat.de</a>
 
 <details>
+<summary><strong>Why is this app not in the App Store or Play Store?</strong></summary>
+
+The answer is simple: I do not have and not willing to have either an Apple nor a Google account. Therefore it is just impossible for me to add Apps to the store myself. Since Gloomhaven Secretariat is open source, everyone is able to put this to the store.
+- for Google Play: [create TWA](https://developers.google.com/codelabs/pwa-in-play) with [bunblewrap](https://github.com/GoogleChromeLabs/bubblewrap)
+- for Apple App Store I can just refer to [PWA Builder](https://blog.pwabuilder.com/posts/publish-your-pwa-to-the-ios-app-store/)
+</details>
+
+<details>
 <summary><strong>Wasn't this called 'Secretary' before?</strong></summary>
 
 Since I got a troll comment about Secretary may be sexist, I thought more about it. So Gloomhaven Secretary becomes Gloomhaven Secretariat!
