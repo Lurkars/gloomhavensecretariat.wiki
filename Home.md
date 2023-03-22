@@ -8,6 +8,16 @@ The answer is simple: I do not have and not willing to have either an Apple nor 
 - for Apple App Store I can just refer to [PWA Builder](https://blog.pwabuilder.com/posts/publish-your-pwa-to-the-ios-app-store/)
 </details>
 
+
+<details>
+<summary><strong>Why so I see different domains posted around like ghs.champonthis.de, gloomhaven-secretary.de or gloomhaven-secretariat.de?</summary>
+
+All three domains are owned by me (they are very cheap 😬👍) and they all link to the same Webserver and therefore to the same version. So in general it will make no difference which URL you use, but I personally would prefer `gloomhaven-secretariat.de`. The only difference is your local game because this is stored per domain. But when using server it makes no difference at all. And if you want to switch because you like one more, you can also export and import your game state under Data Management!
+
+But since everyone can host a version of GHS, you may also find it hosted anywhere else. Then keep an eye on the version, because only the three domains listed here are run by me with the latest version.
+
+And here some history why I run it on the domains: champonthis.de is my personal page, so ghs.champ... was just the first place for me to easy host! Afterwards I brought ...secretary.de. Then I renamed the app to secretariat and added that domain too! Because everyone may started with one of the three and game state is bound to domain, I don't want to shut one domain down and someone list access to his game.</details> 
+
 <details>
 <summary><strong>Wasn't this called 'Secretary' before?</strong></summary>
 
