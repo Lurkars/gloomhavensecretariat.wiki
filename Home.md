@@ -12,7 +12,7 @@ All three domains belong to me (they are very cheap 😬👍) and they all point
 
 But since anyone can host a version of GHS, you might find it hosted somewhere else. Then keep an eye on the version, because only the three domains listed here are hosted by me with the latest version.
 
-And here some history why I run it on the domains: champonthis.de is my personal site, so ghs.champ... was just the first place for me to easily host it! After that I added ...secretary.de. Then I renamed it to secretariat and added that domain too! Since everyone can start with one of the three, and the game state is tied to the domain, I don't want to shut down a domain and have someone list access to their game.
+And here is some history on why I run it on the domains: champonthis.de is my personal site, so ghs.champ... was just the first place for me to easily host it! After that I added ...secretary.de. Then I renamed it to secretariat and added that domain too! Since everyone can start with one of the three, and the game state is tied to the domain, I don't want to shut down a domain and have someone lose access to their game.
 
 ## Wasn't this called 'Secretary' before?
 
