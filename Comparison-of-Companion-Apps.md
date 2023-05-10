@@ -1,3 +1,3 @@
-[**App Comparison is now located here!**](https://github.com/Lurkars/gloomhavensecretariat/blob/main/resources/app-comparison.md)
+[**App comparison is now here!**](https://github.com/Lurkars/gloomhavensecretariat/blob/main/resources/app-comparison.md)
 
-Why ever GitHub supports Footnotes everywhere besides in the Wiki, I moved this page into the repository to make usage of footnotes.
+For whatever reason, GitHub now supports footnotes everywhere except the wiki, so I moved this page into the repository to make use of them.
