@@ -1,4 +1,4 @@
-<a href="https://help.gloomhaven-secretariat.de">Go to the help page at help.gloomhaven-secretariat.de</a
+<a href="https://help.gloomhaven-secretariat.de">Go to the help page at help.gloomhaven-secretariat.de</a>
 
 ## Why is this app not on the App Store or Play Store?
 
