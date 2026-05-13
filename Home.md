@@ -3,7 +3,7 @@
 ## Why is this app not on the App Store or Play Store?
 
 The answer is simple: I do not have an Apple or Google account, nor do I want to. Therefore it is simply impossible for me to add apps to the store myself. Since Gloomhaven Secretariat is open source, anyone can submit it to the store.
-- for Google Play: [create TWA](https://developers.google.com/codelabs/pwa-in-play) with [bunblewrap](https://github.com/GoogleChromeLabs/bubblewrap)
+- for Google Play: [use Capacitor](https://capacitorjs.com/) which is already used to create a signed APK
 - for Apple App Store I can just point to [PWA Builder](https://blog.pwabuilder.com/posts/publish-your-pwa-to-the-ios-app-store/), but also with disclaimer here: I heard that Apple Store Rules are also very strict on PWAs being in store, so no idea if GHS fulfill such requirements
 
 ## Why do I see different domains like ghs.champonthis.de, gloomhaven-secretary.de or gloomhaven-secretariat.de?
